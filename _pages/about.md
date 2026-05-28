@@ -342,7 +342,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   <li><strong>Shuoyan Wei</strong> (2023-present), Beijing Jiaotong University, Phd, Video Super-Resolution, <strong style="color: purple;">1×CVPR, National Scholarship</strong>
   </li>
 
-  <li><strong>Anqi Li</strong> (2022-2025), Beijing Jiaotong University, Master, Image Compression, <strong style="color: purple;">1×ICLR, 1×PR</strong>, ➡️ Now: PhD at Shanghai Jiao Tong University
+  <li><strong>Anqi Li</strong> (2022-2025), Beijing Jiaotong University, Master, Image Compression, <strong style="color: purple;">1×ICLR, 1×PR</strong> ➡️ Now: PhD at Shanghai Jiao Tong University
   </li>
   <li><strong>Yixuan Wu</strong> (2022-2025), Beijing Jiaotong University, Master, Image Super-Resolution, <strong style="color: purple;">2xTMM，1xSCIS</strong>
   </li>
@@ -361,7 +361,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
 
 ## Alumni
 <ul>
-  <li><strong>Kaisheng Pang</strong> (2025-present), Shandong University, Undergraduate, Low-light Enhancement, <strong style="color: purple;">1×TIP</strong>, ➡️ Now: Master at Hong Kong University of Science and Technology (Guangzhou)
+  <li><strong>Kaisheng Pang</strong> (2025-present), Shandong University, Undergraduate, Low-light Enhancement, <strong style="color: purple;">1×TIP</strong> ➡️ Now: Master at Hong Kong University of Science and Technology (Guangzhou)
   </li>
 
   <li><strong>Yunzhe Cheng</strong> (2024-present), Hefei University of Technology, Undergraduate, Image Generation
