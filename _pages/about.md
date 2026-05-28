@@ -311,10 +311,10 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   </li>
 
   <li>
-  <strong>Rongxin Liao</strong> (2023–present) — <strong style="color: purple;">2×TIP, 1×CVPR NTIRE Award, BYD Scholarship</strong>
+  <strong>Rongxin Liao</strong> (2023–present) — <strong style="color: purple;">2×TIP, 1×CVPR NTIRE Award, BYD Scholarship</strong> ➡️ Now: Xiaomi
   </li>
   <li>
-  <strong>Jianlong Zhang</strong> (2023–present)
+  <strong>Jianlong Zhang</strong> (2023–present) ➡️ Now: Baidu(Beijing)
   </li>
   
 </ul>
@@ -342,7 +342,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   <li><strong>Shuoyan Wei</strong> (2023-present), Beijing Jiaotong University, Phd, Video Super-Resolution, <strong style="color: purple;">1×CVPR, National Scholarship</strong>
   </li>
 
-  <li><strong>Anqi Li</strong> (2022-2025), Beijing Jiaotong University, Master, Image Compression, <strong style="color: purple;">1×ICLR</strong>, ➡️ Now: PhD at Shanghai Jiao Tong University
+  <li><strong>Anqi Li</strong> (2022-2025), Beijing Jiaotong University, Master, Image Compression, <strong style="color: purple;">1×ICLR, 1×PR</strong>, ➡️ Now: PhD at Shanghai Jiao Tong University
   </li>
   <li><strong>Yixuan Wu</strong> (2022-2025), Beijing Jiaotong University, Master, Image Super-Resolution, <strong style="color: purple;">2xTMM，1xSCIS</strong>
   </li>
