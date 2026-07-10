@@ -325,7 +325,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
 <ul>
   <li><strong>Chen Zhou</strong> (2025-present), Beijing Jiaotong University, Phd, Image Fusion
   </li>
-  <li><strong>Jiaxin Wang</strong> (2025-present), Beijing Jiaotong University, Master, Motion Generation
+  <li><strong>Jiaxin Wang</strong> (2025-present), Beijing Jiaotong University, Master, Motion Generation, <strong style="color: purple;">1×MM</strong>
   </li>
 
   <li><strong>Jiaquan Zheng</strong> (2024–present), Beijing Jiaotong University, Undergraduate, Video Compression
