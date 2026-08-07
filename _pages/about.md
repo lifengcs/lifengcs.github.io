@@ -336,7 +336,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   <li><strong>MingSheng Wang</strong> (2023–present), Hefei University of Technology, Master, Model Quantization, <strong style="color: purple;">1×AAAI, National Scholarship</strong>
   </li>
 
-  <li><strong>Yuxuan Zheng</strong> (2023–present), Beijing Jiaotong University, Master, Image Enhancement
+  <li><strong>Yuxuan Zheng</strong> (2023–present), Beijing Jiaotong University, Master, Image Enhancement, <strong style="color: purple;">1×TCSVT</strong>
   </li>
 
   <li><strong>Shuoyan Wei</strong> (2023-present), Beijing Jiaotong University, Phd, Video Super-Resolution, <strong style="color: purple;">1×CVPR, National Scholarship</strong>
