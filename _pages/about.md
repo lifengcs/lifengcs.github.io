@@ -364,7 +364,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   <li><strong>Kaisheng Pang</strong> (2025-present), Shandong University, Undergraduate, Low-light Enhancement, <strong style="color: purple;">1×TIP</strong> ➡️ Now: Master at Hong Kong University of Science and Technology (Guangzhou)
   </li>
 
-  <li><strong>Yunzhe Cheng</strong> (2024-present), Hefei University of Technology, Undergraduate, Image Generation
+  <li><strong>Yunzhe Cheng</strong> (2024-present), Hefei University of Technology, Undergraduate, Image Generation, <strong style="color: purple;">1×PR</strong>
   </li>
 
   <li><strong>Junjie Zhao</strong> (2024-present), Hefei University of Technology, Undergraduate ➡️ Now: PhD at Shanghai Jiao Tong University
