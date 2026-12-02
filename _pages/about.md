@@ -314,7 +314,7 @@ IEEE Transactions on Image Processing (**TIP**), 2020
   <strong>Rongxin Liao</strong> (2023–present) — <strong style="color: purple;">2×TIP, 1×CVPR NTIRE Award, BYD Scholarship</strong> ➡️ Now: Xiaomi
   </li>
   <li>
-  <strong>Jianlong Zhang</strong> (2023–present) ➡️ Now: Baidu(Beijing)
+  <strong>Jianlong Zhang</strong> (2023–present) — <strong style="color: purple;">1×IEEE TGRS</strong> ➡️ Now: Baidu(Beijing)
   </li>
   
 </ul>
